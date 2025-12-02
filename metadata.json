@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GK News - Digital Newsroom",
+  "description": "Professional news platform featuring real-time updates, public voice reporting, and an interactive AI news assistant powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
